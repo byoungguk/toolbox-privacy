@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생활 공구함 개인정보처리방침</title>
+<style>
+  :root { --ink:#161d1f; --sub:#3f4a4e; --line:#d9e3e6; --accent:#1c6a80; --bg:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#dde4e6; --sub:#a9b4b8; --line:#2a3437; --accent:#8fd3e6; --bg:#101618; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: -apple-system, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height:1.8; font-size:18px; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
+  .sub { color:var(--sub); }
+  table { border-collapse:collapse; width:100%; font-size:1rem; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th { background:color-mix(in srgb, var(--accent) 10%, transparent); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>생활 공구함 개인정보처리방침</h1>
+<p class="sub">시행일: 2026년 11월 28일</p>
+
+<p>"생활 공구함"(이하 "앱")은 휴대폰 센서로 수평계, 화면 자, 각도기, 나침반, 소음 측정기, 기울기 측정을 제공하는 무료 앱입니다.
+앱은 회원가입이 없고 개발자가 운영하는 서버도 없습니다. 모든 측정은 휴대폰 안에서 이루어집니다.</p>
+
+<h2>1. 마이크 (소음 측정기)</h2>
+<ul>
+  <li>마이크 권한은 소음 측정기를 처음 열 때만 요청하며, 허용하지 않아도 다른 공구는 그대로 쓸 수 있습니다.</li>
+  <li>마이크로 들어온 소리는 소리 크기(dB)를 계산하는 데에만 쓰고 곧바로 버립니다. <strong>녹음 파일로 저장하지 않고, 어디로도 전송하지 않습니다.</strong></li>
+  <li>소음 측정 화면을 벗어나거나 앱이 화면 뒤로 가면 마이크를 바로 끕니다.</li>
+</ul>
+
+<h2>2. 센서</h2>
+<p>수평계, 기울기 측정, 각도기, 나침반은 가속도, 중력, 자기장, 회전 센서 값을 화면에 보여 주는 데에만 씁니다. 센서 값은 저장하거나 전송하지 않습니다. 위치 권한은 사용하지 않습니다.</p>
+
+<h2>3. 기기 안에만 저장되는 정보</h2>
+<ul>
+  <li>측정 기록(날짜, 측정값, 메모, 공구별 최근 20개): 휴대폰 안에만 저장됩니다.</li>
+  <li>설정과 보정값(단위, 진동, 화면 꺼짐 방지, 수평계 영점, 화면 자 카드 보정, 소음 보정): 휴대폰 안에만 저장됩니다.</li>
+</ul>
+<p>이 정보는 휴대폰 자동 클라우드 백업에서도 제외되며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+<h2>4. 광고 (Google AdMob)</h2>
+<p>앱은 무료 운영을 위해 Google AdMob 광고를 표시합니다. 광고 제공을 위해 Google 은 다음 정보를 수집·처리할 수 있습니다.</p>
+<table>
+  <tr><th>정보</th><th>목적</th></tr>
+  <tr><td>광고 ID (기기 광고 식별자)</td><td>광고 표시, 광고 성과 측정, 부정 사용 방지</td></tr>
+  <tr><td>IP 주소에 따른 대략적인 위치</td><td>광고 표시, 부정 사용 방지</td></tr>
+  <tr><td>광고 상호작용, 앱 진단 정보</td><td>광고 성과 측정, 오류 분석</td></tr>
+</table>
+<p>유럽경제지역, 영국, 스위스 등 동의가 필요한 지역에서는 광고 동의 화면(Google UMP)을 표시하며, 앱 설정에서 언제든 바꿀 수 있습니다.
+휴대폰 설정에서 광고 ID 를 재설정하거나 삭제할 수 있습니다.
+Google 의 데이터 처리 방식: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p>마이크 소리, 센서 값, 측정 기록은 광고 SDK 에 전달되지 않습니다.</p>
+
+<h2>5. 권한</h2>
+<table>
+  <tr><th>권한</th><th>용도</th></tr>
+  <tr><td>마이크</td><td>소음 측정기의 소리 크기 계산 (녹음, 저장, 전송 없음)</td></tr>
+  <tr><td>진동</td><td>수평이 맞았을 때 짧은 진동 (설정에서 끌 수 있음)</td></tr>
+  <tr><td>인터넷, 네트워크 상태, 광고 ID</td><td>광고 표시 (광고 SDK)</td></tr>
+</table>
+<p>연락처, 위치, 사진, 저장소 권한은 요청하지 않습니다.</p>
+
+<h2>6. 측정값 안내</h2>
+<p>앱의 모든 측정값은 참고용이며 공인 측정이 아닙니다. 휴대폰마다 센서와 마이크 특성이 달라 오차가 있을 수 있습니다.</p>
+
+<h2>7. 아동</h2>
+<p>앱은 13세 미만 아동을 대상으로 하지 않습니다.</p>
+
+<h2>8. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:jjangkbg@gmail.com">jjangkbg@gmail.com</a></p>
+
+<h2>9. 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 게시하고 시행일을 갱신합니다.</p>
+</main>
+</body>
+</html>
